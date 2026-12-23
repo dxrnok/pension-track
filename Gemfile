@@ -60,3 +60,5 @@ group :development do
 end
 
 gem "dotenv-rails", "~> 3.2", groups: [:development, :test]
+
+gem "rspec-rails", "~> 8.1", groups: [:development, :test]
